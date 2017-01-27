@@ -1,4 +1,30 @@
 ## 字节码指令助记符
-指令|助记符|描述
---- |---|---
+### 占位区
+指令|助记符|描述 
+----|---|-----
 0x00|nop|无操作
+
+### 常量操作区
+指令|助记符|描述
+----|---|-----
+0x01|aconst_null|将null推送至栈顶
+0x02|iconst_m1|将int型-1推送至栈顶
+0x03|iconst_0|将int型0推送至栈顶
+0x04|iconst_1|将int型1推送至栈顶
+0x05|iconst_2|将int型2推送至栈顶
+0x06|iconst_3|将int型3推送至栈顶
+0x07|iconst_4|将int型4推送至栈顶
+0x08|iconst_5|将int型5推送至栈顶
+0x09|lconst_0|将long型0推送至栈顶
+0x0A|lconst_1|将long型1推送至栈顶
+0x0B|fconst_0|将float型0推送至栈顶
+0x0C|fconst_1|将float型1推送至栈顶
+0x0D|fconst_2|将float型2推送至栈顶
+0x0E|dconst_0|将double型0推送至栈顶
+0x0F|dconst_1|将double型1推送至栈顶
+0x10|bipush|将单字节的常量值(-128~127)推送至栈顶
+0x11|sipush|将双字节的常量值(-32768~32767)推送至栈顶
+0x12|ldc|将int,float或String型常量值从常量池中推送至栈顶
+0x13|ldc_w|将int,float或String型常量值从常量池中推送至栈顶(使用宽池地址进行索引)
+0x14|ldc2_w|将long或double型常量值从常量池中推送至栈顶(使用宽池地址进行索引)
+ 
