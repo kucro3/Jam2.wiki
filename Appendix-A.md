@@ -4,6 +4,7 @@
 [数组取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组取操作区
 [本地变量存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量存操作区
 [数组存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组存操作区
+[无操作数栈操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#无操作数栈操作区
 
 ## 附录A（字节码指令助记符（顺序区域分段列举））
 
@@ -132,3 +133,12 @@
 0x54|bastore|将栈顶boolean或byte型数值存入boolean或byte型数组的指定索引处
 0x55|castore|将栈顶char型数值存入char型数组的指定索引处
 0x56|sastore|将栈顶short型数值存入short型数组的指定索引处
+
+#### 无操作数栈操作区
+指令|助记符|描述
+----|---|-----
+0x57|pop|弹出栈顶数值（数值一定不是long型或double型的）
+0x58|pop2|弹出栈顶两个数值（或者为一个long型或double型数值）
+0x59|dup|复制栈顶数值（数值一定不是long型或double型的）并复制后压入栈顶
+0x5A|dup_x1|复制栈顶数值（数值一定不是long型或double型的）并复制后压入栈顶两次
+0x5B|dup_x2|复制栈顶数值（数值一定不是long型或double型的）并复制后压入栈顶三次
