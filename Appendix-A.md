@@ -2,14 +2,16 @@
 [常量操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#常量操作区
 [本地变量取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量取操作区
 [数组取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组取操作区
+[本地变量存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量存操作区
 
 ## 附录A（字节码指令助记符（顺序区域分段列举））
 
 ### 目录
-* [占位区][占位区]
-* [常量操作区][常量操作区]
-* [本地变量取操作区][本地变量取操作区]
-* [数组取操作区][数组取操作区]
+* [（0x00 ~ 0x00） 占位区][占位区]
+* [（0x01 ~ 0x14） 常量操作区][常量操作区]
+* [（0x15 ~ 0x2D） 本地变量取操作区][本地变量取操作区]
+* [（0x2E ~ 0x35） 数组取操作区][数组取操作区]
+* [（0x36 ~ 0x4E） 本地变量存操作区][本地变量存操作区]
 
 ### 附表 
 #### 占位区
@@ -84,3 +86,32 @@
 0x33|baload|将boolean或byte型数组中指定索引处的数值推送至栈顶
 0x34|caload|将char型数组中指定索引处的数值推送至栈顶
 0x35|saload|将short型数组中指定索引处的数值推送至栈顶
+
+#### 本地变量存操作区
+指令|助记符|描述
+----|---|-----
+0x36|istore|将栈顶int型数值存入指定索引的本地变量
+0x37|lstore|将栈顶long型数值存入指定索引的本地变量
+0x38|fstore|将栈顶float型数值存入指定索引的本地变量
+0x39|dstore|将栈顶double型数值存入指定索引的本地变量
+0x3A|astore|将栈顶引用存入指定索引的本地变量
+0x3B|istore_0|将栈顶int型数值存入索引为0的本地变量
+0x3C|istore_1|将栈顶int型数值存入索引为1的本地变量
+0x3D|istore_2|将栈顶int型数值存入索引为2的本地变量
+0x3E|istore_3|将栈顶int型数值存入索引为3的本地变量
+0x3F|lstore_0|将栈顶long型数值存入索引为0的本地变量
+0x40|lstore_1|将栈顶long型数值存入索引为1的本地变量
+0x41|lstore_2|将栈顶long型数值存入索引为2的本地变量
+0x42|lstore_3|将栈顶long型数值存入索引为3的本地变量
+0x43|fstore_0|将栈顶float型数值存入索引为0的本地变量
+0x44|fstore_1|将栈顶float型数值存入索引为1的本地变量
+0x45|fstore_2|将栈顶float型数值存入索引为2的本地变量
+0x46|fstore_3|将栈顶float型数值存入索引为3的本地变量
+0x47|dstore_0|将栈顶double型数值存入索引为0的本地变量
+0x48|dstore_1|将栈顶double型数值存入索引为1的本地变量
+0x49|dstore_2|将栈顶double型数值存入索引为2的本地变量
+0x4A|dstore_3|将栈顶double型数值存入索引为3的本地变量
+0x4B|astore_0|将栈顶引用存入索引为0的本地变量
+0x4C|astore_1|将栈顶引用存入索引为1的本地变量
+0x4D|astore_2|将栈顶引用存入索引为2的本地变量
+0x4E|astore_3|将栈顶引用存入索引为3的本地变量
