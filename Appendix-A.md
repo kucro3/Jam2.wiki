@@ -1,3 +1,4 @@
+[占位区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#占位区 
 ## 附录A（字节码指令助记符（顺序区域分段列举））
 ### 目录
 
