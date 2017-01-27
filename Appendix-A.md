@@ -1,12 +1,15 @@
 [占位区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#占位区
 [常量操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#常量操作区
 [本地变量取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量取操作区
+[数组取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组取操作区
 
 ## 附录A（字节码指令助记符（顺序区域分段列举））
+
 ### 目录
 * [占位区][占位区]
 * [常量操作区][常量操作区]
 * [本地变量取操作区][本地变量取操作区]
+* [数组取操作区][数组取操作区]
 
 ### 附表 
 #### 占位区
@@ -66,3 +69,18 @@
 0x2B|aload_1|将索引为1的引用型本地变量推送至栈顶
 0x2C|aload_2|将索引为2的引用型本地变量推送至栈顶
 0x2D|aload_3|将索引为3的引用型本地变量推送至栈顶
+
+#### 数组取操作区
+
+*注:此区指令依赖其索引可能抛出java.lang.ArrayIndexOutOfBoundsException*
+
+指令|助记符|描述
+----|---|-----
+0x2E|iaload|将int型数组中指定索引处的数值推送至栈顶
+0x2F|laload|将long型数组中指定索引处的数值推送至栈顶
+0x30|faload|将float型数组中指定索引处的数值推送至栈顶
+0x31|daload|将double型数组中指定索引处的数值推送至栈顶
+0x32|aaload|将引用型数组中指定索引处的引用推送至栈顶
+0x33|baload|将boolean或byte型数组中指定索引处的数值推送至栈顶
+0x34|caload|将char型数组中指定索引处的数值推送至栈顶
+0x35|saload|将short型数组中指定索引处的数值推送至栈顶
