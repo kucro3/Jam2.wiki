@@ -1,6 +1,12 @@
-[占位区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#占位区 
+[占位区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#占位区
+[常量操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#常量操作区
+[本地变量取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量取操作区
+
 ## 附录A（字节码指令助记符（顺序区域分段列举））
 ### 目录
+* [占位区][占位区]
+* [常量操作区][常量操作区]
+* [本地变量取操作区][本地变量取操作区]
 
 ### 附表 
 #### 占位区
