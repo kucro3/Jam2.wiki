@@ -3,6 +3,7 @@
 [本地变量取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量取操作区
 [数组取操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组取操作区
 [本地变量存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量存操作区
+[数组存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组存操作区
 
 ## 附录A（字节码指令助记符（顺序区域分段列举））
 
@@ -12,6 +13,7 @@
 * [（0x15 ~ 0x2D） 本地变量取操作区][本地变量取操作区]
 * [（0x2E ~ 0x35） 数组取操作区][数组取操作区]
 * [（0x36 ~ 0x4E） 本地变量存操作区][本地变量存操作区]
+* [（0x4F ~ 0x56） 数组存操作区][数组存操作区]
 
 ### 附表 
 #### 占位区
@@ -115,3 +117,18 @@
 0x4C|astore_1|将栈顶引用存入索引为1的本地变量
 0x4D|astore_2|将栈顶引用存入索引为2的本地变量
 0x4E|astore_3|将栈顶引用存入索引为3的本地变量
+
+#### 数组存操作区 
+
+*注:此区指令依赖其索引可能抛出java.lang.ArrayIndexOutOfBoundsException*
+
+指令|助记符|描述
+----|---|-----
+0x4F|iastore|将栈顶int型数值存入int型数组的指定索引处
+0x50|lastore|将栈顶long型数值存入long型数组的指定索引处
+0x51|fastore|将栈顶float型数值存入float型数组的指定索引处
+0x52|dastore|将栈顶double型数值存入double型数组的指定索引处
+0x53|aastore|将栈顶引用型数值存入引用型数组的指定索引处
+0x54|bastore|将栈顶boolean或byte型数值存入boolean或byte型数组的指定索引处
+0x55|castore|将栈顶char型数值存入char型数组的指定索引处
+0x56|sastore|将栈顶short型数值存入short型数组的指定索引处
