@@ -5,6 +5,8 @@
 [本地变量存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#本地变量存操作区
 [数组存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组存操作区
 [无操作数栈操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#无操作数栈操作区
+[数字运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数字运算操作区
+[自增运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#自增运算操作区
 
 ## 附录A（字节码指令助记符）
 
@@ -16,6 +18,8 @@
 * [（0x36 ~ 0x4E） 本地变量存操作区][本地变量存操作区]
 * [（0x4F ~ 0x56） 数组存操作区][数组存操作区]
 * [（0x57 ~ 0x5F） 无操作数栈操作区][无操作数栈操作区]
+* [（0x60 ~ 0x83） 数字运算操作区][数字运算操作区]
+* [（0x84 ~ 0x84） 自增运算操作区][自增运算操作区]
 
 ### 附表 
 #### 占位区
@@ -187,3 +191,8 @@
 0x81|lor|将栈顶两个long型数值按位或运算后将结果压入栈顶
 0x82|ixor|将栈顶两个int型数值按位异或运算后将结果压入栈顶
 0x83|lxor|将栈顶两个long型数值按位异或运算后将结果压入栈顶
+
+#### 自增运算操作区
+指令|助记符|描述
+----|---|-----
+0x84|iinc|将指定int型变量增加指定值
