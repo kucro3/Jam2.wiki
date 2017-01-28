@@ -100,7 +100,7 @@
 
 #### 数组取操作区
 
-*注:此区指令依赖其索引可能抛出java.lang.ArrayIndexOutOfBoundsException*
+*注:此区指令依赖其索引可能抛出`java.lang.ArrayIndexOutOfBoundsException`*
 
 指令|助记符|描述
 ----|---|-----
@@ -144,7 +144,7 @@
 
 #### 数组存操作区 
 
-*注:此区指令依赖其索引可能抛出java.lang.ArrayIndexOutOfBoundsException*
+*注:此区指令依赖其索引可能抛出`java.lang.ArrayIndexOutOfBoundsException`*
 
 指令|助记符|描述
 ----|---|-----
@@ -275,8 +275,8 @@
 指令|助记符|描述
 ----|---|-----
 0xA7|goto|无条件跳转
-0xA8|jsr|跳转至指定单字索引位置，并将下一条指令相对地址压入栈顶
-0xA9|ret|返回至本地变量指定的索引位置
+0xA8|***jsr***|跳转至指定单字索引位置，并将下一条指令相对地址压入栈顶
+0xA9|***ret***|返回至本地变量指定的索引位置
 
 #### Switch跳转操作区
 指令|助记符|描述
@@ -310,3 +310,43 @@
 0xB8|invokestatic|调用静态方法
 0xB9|invokeinterface|调用接口方法
 0xBA|invokedynamic|调用动态方法
+
+#### 对象操作区
+
+*注:原始类型(Primitive type)是指所有非对象的类型， 比如 `short`, `int`, `long`, `double` 等*
+
+指令|助记符|描述
+----|---|-----
+0xBB|new|分配一个未初始化对象，并将其引用推入栈顶
+0xBC|newarray|分配一个指定**原始类型**的数组，并将其引用推入栈顶
+0xBD|anewarray|分配一个指定非**原始类型**的数组，并将其引用推入栈顶
+0xBE|arraylength|获得数组长度并压入栈顶
+0xBF|athrow|抛出栈顶异常引用
+0xC0|checkcast|检查类型，若类型不符合要求则抛出`java.lang.ClassCastException`
+0xC1|instanceof|检查类型，若类型符合要求则将1压入栈顶，反则将0压入栈顶
+0xC2|monitorenter|获得对象锁
+0xC3|monitorexit|释放对象锁
+
+#### 扩展指令区
+指令|助记符|描述
+----|---|-----
+0xC4|wide|扩展索引宽度
+0xC5|multianewarray|创建指定类型和指定维度的多维数组，并将其引用压入栈顶
+0xC6|ifnull|栈顶引用为null时跳转
+0xC7|ifnonnull|栈顶引用不为null时跳转
+0xC8|goto_w|宽索引的[**`goto`**][无条件跳转操作区]
+0xC9|***jsr_w***|宽索引的[**`jsr`**][无条件跳转操作区]
+
+#### 保留占位区
+
+*注:此区指令一般只被调试器或其他特殊情况所用，不应该在正式编译的class文件中出现*
+
+>*理论上 0xCB ~ 0xFD 的空区都可被调试器及其他特殊情况利用，但不能保证以后版本的VM不会添加更多指令*
+
+>*所以官方保留了三条指令*
+
+指令|助记符|描述
+----|---|-----
+0xCA|breakpoint|
+0xFE|impdep1|
+0xFF|impdep2|
