@@ -6,7 +6,7 @@
 [数组存操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数组存操作区
 [无操作数栈操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#无操作数栈操作区
 
-## 附录A（字节码指令助记符（顺序区域分段列举））
+## 附录A（字节码指令助记符）
 
 ### 目录
 * [（0x00 ~ 0x00） 占位区][占位区]
