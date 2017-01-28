@@ -7,6 +7,7 @@
 [无操作数栈操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#无操作数栈操作区
 [数字运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数字运算操作区
 [自增运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#自增运算操作区
+[数值类型转换操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数值类型转换操作区
 
 ## 附录A（字节码指令助记符）
 
@@ -20,6 +21,7 @@
 * [（0x57 ~ 0x5F） 无操作数栈操作区][无操作数栈操作区]
 * [（0x60 ~ 0x83） 数字运算操作区][数字运算操作区]
 * [（0x84 ~ 0x84） 自增运算操作区][自增运算操作区]
+* [（0x85 ~ 0x93） 数值类型转换操作区][数值类型转换操作区]
 
 ### 附表 
 #### 占位区
@@ -196,3 +198,22 @@
 指令|助记符|描述
 ----|---|-----
 0x84|iinc|将指定int型变量增加指定值
+
+#### 数值类型转换操作区
+指令|助记符|描述
+----|---|-----
+0x85|i2l|将栈顶的int型数值转换为long型数值后压入栈顶
+0x86|i2f|将栈顶的int型数值转换为float型数值后压入栈顶
+0x87|i2d|将栈顶的int型数值转换为double型数值后压入栈顶
+0x88|l2i|将栈顶的long型数值转换为int型数值后压入栈顶
+0x89|l2f|将栈顶的long型数值转换为float型数值后压入栈顶
+0x8A|l2d|将栈顶的long型数值转换为double型数值后压入栈顶
+0x8B|f2i|将栈顶的float型数值转换为int型数值后压入栈顶
+0x8C|f2l|将栈顶的float型数值转换为long型数值后压入栈顶
+0x8D|f2d|将栈顶的float型数值转换为double型数值后压入栈顶
+0x8E|d2i|将栈顶的double型数值转换为int型数值后压入栈顶
+0x8F|d2l|将栈顶的double型数值转换为long型数值后压入栈顶
+0x90|d2f|将栈顶的double型数值转换为float型数值后压入栈顶
+0x91|i2b|将栈顶的int型数值转换为byte型数值后压入栈顶
+0x92|i2c|将栈顶的int型数值转换为char型数值后压入栈顶
+0x93|i2s|将栈顶的int型数值转换为short型数值后压入栈顶
