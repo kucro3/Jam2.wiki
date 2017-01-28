@@ -16,6 +16,9 @@
 [方法返回操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#方法返回操作区
 [域操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#域操作区
 [方法调用操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#方法调用操作区
+[对象操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#对象操作区
+[扩展指令区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#扩展指令区
+[保留占位区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#保留占位区
 
 ## 附录A（字节码指令助记符）
 
@@ -38,6 +41,9 @@
 * [（0xAC ~ 0xB1） 方法返回操作区][方法返回操作区]
 * [（0xB2 ~ 0xB5） 域操作区][域操作区]
 * [（0xB6 ~ 0xBA） 方法调用操作区][方法调用操作区]
+* [（0xBB ~ 0xC3） 对象操作区][对象操作区]
+* [（0xC4 ~ 0xC9） 扩展指令区][扩展指令区]
+* [**保留占位区**][保留占位区]
 
 ### 附表 
 #### 占位区
