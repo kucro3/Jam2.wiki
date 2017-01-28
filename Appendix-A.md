@@ -11,6 +11,11 @@
 [条件运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#条件运算操作区
 [单操作数条件跳转]:https://github.com/kucro3/Jam2/wiki/Appendix-A#单操作数条件跳转操作区
 [双操作数条件跳转]:https://github.com/kucro3/Jam2/wiki/Appendix-A#双操作数条件跳转操作区
+[无条件跳转操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#无条件跳转操作区
+[Switch跳转操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#Switch跳转操作区
+[方法返回操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#方法返回操作区
+[域操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#域操作区
+[方法调用操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#方法调用操作区
 
 ## 附录A（字节码指令助记符）
 
@@ -28,6 +33,11 @@
 * [（0x94 ~ 0x98） 条件运算操作区][条件运算操作区]
 * [（0x99 ~ 0x9E） 单操作数条件跳转操作区][单操作数条件跳转]
 * [（0x9F ~ 0xA6） 双操作数条件跳转操作区][双操作数条件跳转]
+* [（0xA7 ~ 0xA9） 无条件跳转操作区][无条件跳转操作区]
+* [（0xAA ~ 0xAB） Switch跳转操作区][Switch跳转操作区]
+* [（0xAC ~ 0xB1） 方法返回操作区][方法返回操作区]
+* [（0xB2 ~ 0xB5） 域操作区][域操作区]
+* [（0xB6 ~ 0xBA） 方法调用操作区][方法调用操作区]
 
 ### 附表 
 #### 占位区
