@@ -9,8 +9,8 @@
 [自增运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#自增运算操作区
 [数值类型转换操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#数值类型转换操作区
 [条件运算操作区]:https://github.com/kucro3/Jam2/wiki/Appendix-A#条件运算操作区
-[单操作数条件跳转]:https://github.com/kucro3/Jam2/wiki/Appendix-A#单操作数条件跳转
-[双操作数条件跳转]:https://github.com/kucro3/Jam2/wiki/Appendix-A#双操作数条件跳转
+[单操作数条件跳转]:https://github.com/kucro3/Jam2/wiki/Appendix-A#单操作数条件跳转操作区
+[双操作数条件跳转]:https://github.com/kucro3/Jam2/wiki/Appendix-A#双操作数条件跳转操作区
 
 ## 附录A（字节码指令助记符）
 
@@ -26,8 +26,8 @@
 * [（0x84 ~ 0x84） 自增运算操作区][自增运算操作区]
 * [（0x85 ~ 0x93） 数值类型转换操作区][数值类型转换操作区]
 * [（0x94 ~ 0x98） 条件运算操作区][条件运算操作区]
-* [（0x99 ~ 0x9E） 单操作数条件跳转][单操作数条件跳转]
-* [（0x9F ~ 0xA6） 双操作数条件跳转][双操作数条件跳转]
+* [（0x99 ~ 0x9E） 单操作数条件跳转操作区][单操作数条件跳转]
+* [（0x9F ~ 0xA6） 双操作数条件跳转操作区][双操作数条件跳转]
 
 ### 附表 
 #### 占位区
@@ -233,7 +233,7 @@
 0x97|dcmpl|比较栈顶两double型数值的大小并将结果（1，0，-1）压入栈顶，当其中一个值为NaN时将-1压入栈顶
 0x98|dcmpg|比较栈顶两double型数值的大小并将结果（1，0，-1）压入栈顶，当其中一个值为NaN时将1压入栈顶
 
-#### 单操作数条件跳转
+#### 单操作数条件跳转操作区
 指令|助记符|描述
 ----|---|-----
 0x99|ifeq|当栈顶int型数值等于0时跳转
@@ -243,7 +243,7 @@
 0x9D|ifgt|当栈顶int型数值大于0时跳转
 0x9E|ifle|当栈顶int型数值小于等于0时跳转
 
-#### 双操作数条件跳转
+#### 双操作数条件跳转操作区
 
 *注:双操作数指令中，栈顶元素作源操作数2，栈深为1处的元素作源操作数1*
 
@@ -257,3 +257,46 @@
 0xA4|if_icmple|比较栈顶两int型数值大小，源操作数1小于等于源操作数2时跳转
 0xA5|if_acmpeq|比较栈顶两引用型，若引用相同则跳转
 0xA6|if_acmpne|比较栈顶两引用型，若引用不相同则跳转
+
+#### 无条件跳转操作区
+
+*jsr、ret指令在Java7后已被弃置*
+
+指令|助记符|描述
+----|---|-----
+0xA7|goto|无条件跳转
+0xA8|jsr|跳转至指定单字索引位置，并将下一条指令相对地址压入栈顶
+0xA9|ret|返回至本地变量指定的索引位置
+
+#### Switch跳转操作区
+指令|助记符|描述
+----|---|-----
+0xAA|tableswitch|用于线性的case值条件跳转
+0xAB|lookupswitch|用于非线性的case值条件跳转
+
+#### 方法返回操作区
+指令|助记符|描述
+----|---|-----
+0xAC|ireturn|从当前方法返回int型数值
+0xAD|lreturn|从当前方法返回long型数值
+0xAE|freturn|从当前方法返回float型数值
+0xAF|dreturn|从当前方法返回double型数值
+0xB0|areturn|从当前方法返回对象引用
+0xB1|return|无返回值跳出方法
+
+#### 域操作区
+指令|助记符|描述
+----|---|-----
+0xB2|getstatic|获取指定类的静态域并把值压入栈顶
+0xB3|putstatic|将栈顶的值存入指定类的静态域
+0xB4|getfield|获取指定引用的实例域并把值压入栈顶
+0xB5|putfield|将栈顶的值存入指定引用的实例域
+
+#### 方法调用操作区
+指令|助记符|描述
+----|---|-----
+0xB6|invokevirtual|调用实例方法
+0xB7|invokespecial|特殊调用（超类构造方法、实例构造函数、私有方法）
+0xB8|invokestatic|调用静态方法
+0xB9|invokeinterface|调用接口方法
+0xBA|invokedynamic|调用动态方法
