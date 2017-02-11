@@ -5,3 +5,4 @@
 |ACC_BRIDGE|0x0040|表明该字段为桥接字段||||√|
 |ACC_ABSTRACT|0x0400|表明该方法或类为抽象|√|√|||
 |ACC_ANNOTATION|0x2000|表明该类是一个标签类(@interface)|√||||
+|ACC_ENUM|0x4000|表明该类为枚举类(enum)|√||||
