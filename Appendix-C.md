@@ -6,3 +6,4 @@
 |ACC_ABSTRACT|0x0400|表明该方法或类为抽象|√|√|||
 |ACC_ANNOTATION|0x2000|表明该类是一个标签类(@interface)|√||||
 |ACC_ENUM|0x4000|表明该类为枚举类(enum)|√||||
+|ACC_FINAL|0x0010|将该字段标记为final|√|√|√||
