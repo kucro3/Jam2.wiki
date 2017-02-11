@@ -4,6 +4,7 @@
 |-----|----|----|-----|-------|------|---------|
 |ACC_FINAL|0x0010|将该字段标记为final|√|√|√||
 |ACC_BRIDGE|0x0040|表明该字段为桥接字段||||√|
+|ACC_NATIVE|0x0100|表明该方法是一个JNI本地接口||√|||
 |ACC_INTERFACE|0x0200|表明该类是一个接口类(interface)|√||||
 |ACC_ABSTRACT|0x0400|表明该方法或类为抽象|√|√|||
 |ACC_ANNOTATION|0x2000|表明该类是一个标签类(@interface)|√||||
